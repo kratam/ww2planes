@@ -1,0 +1,1 @@
+{ "name": "Front felett", "short_name": "Front", "lang": "hu", "display": "fullscreen", "orientation": "landscape", "start_url": "./", "background_color": "#1b2a38", "theme_color": "#1b2a38", "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }
